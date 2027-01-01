@@ -6,7 +6,7 @@ Calendar for tracking expenses during the month.
 
 This project is currently using this main tech stack:
 
-- mise version manager for the package managers
+- mise version manager for the package managers, rust compiler, etc.
 - bun/cargo for the package managers
 - Vue/Typescript for the frontend
 - Tauri/Rust for the backend
@@ -72,4 +72,20 @@ on the next sync.
 
    Expect `relrowsecurity = true` and one policy per allowed operation. There is no
    DELETE policy on purpose: rows are soft-deleted through the `deleted` flag.
+
+# Goals (kinda ordered)
+
+1. Add shadcn so i can build reusable components
+1. Decide on themeing options
+1. Move login/signup to its own form component, right now it's all in the App.vue
+1. Save user tokens after successful logins
+1. Finalize the dabatase setup, need to add selects, udpates and inserts to tables.
+1. Make a list view for the expenses, simple initial view to see data.
+1. Create an "add expense workflow", need to evaluate how this is going to work in the frontend, how it should look.
+1. Create a "delete expense workflow", probably way easier than add expense but need to think about where this should go in the list and calendar view.
+1. Create a calendar view for expenses
+1. Filtering expense type -work, etc
+1. Add options menu
+1. Add light theme and theme option
+1. Make sure it works on Android
 
