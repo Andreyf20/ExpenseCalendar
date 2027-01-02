@@ -76,7 +76,6 @@ on the next sync.
 # Goals (kinda ordered)
 
 1. Add shadcn so i can build reusable components
-1. Decide on themeing options
 1. Move login/signup to its own form component, right now it's all in the App.vue
 1. Save user tokens after successful logins
 1. Finalize the dabatase setup, need to add selects, udpates and inserts to tables.
@@ -86,6 +85,6 @@ on the next sync.
 1. Create a calendar view for expenses
 1. Filtering expense type -work, etc
 1. Add options menu
-1. Add light theme and theme option
+1. Add a way to toggle light theme and dark theme option
 1. Make sure it works on Android
 
