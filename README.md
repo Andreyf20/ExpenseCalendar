@@ -23,7 +23,14 @@ Before even trying to run the project you need to install the dependencies:
 - rustup: rust environment
 - supabase cli: if db modifications are needed
 
-## After installing dependencies
+## .env
+
+```env
+VITE_SUPABASE_URL=<url_here>
+VITE_SUPABASE_PUBLISHABLE_KEY=<key_here>
+```
+
+## Setup PC
 
 ```
 $ mise trust
@@ -32,7 +39,7 @@ $ bun install/bun ci
 $ bun run tauri dev
 ```
 
-# Setup Android
+## Setup Android
 
 1. Download java, ex `sudo pacman -S jdk17-openjdk`.
 1. Download the latest version of the [command line tools](https://developer.android.com/studio#command-tools)
@@ -43,6 +50,10 @@ $ bun run tauri dev
 1. Run `$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --sdk_root="$ANDROID_HOME" "platform-tools" "platforms;android-34" "build-tools;34.0.0" "ndk;27.3.13750724"`
 1. Run `rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android x86_64-linux-android`
 1. Run `bun run tauri android build --debug --apk` to create the apk for testing
+
+## Setup IOS
+
+TODO
 
 # Sync to db schema
 
