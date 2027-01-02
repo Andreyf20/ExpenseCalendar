@@ -32,6 +32,18 @@ $ bun install/bun ci
 $ bun run tauri dev
 ```
 
+# Setup Android
+
+1. Download java, ex `sudo pacman -S jdk17-openjdk`.
+1. Download the latest version of the [command line tools](https://developer.android.com/studio#command-tools)
+1. Unzip it and put it somewhere that makes sense, ex: `~/Android/Sdk/cmdline-tools/latest`
+1. Export env var ANDROID_HOME=$HOME/Android/Sdk
+1. Export env var NDK_HOME=$ANDROID_HOME/ndk/27.3.13750724
+1. Run `$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --sdk_root="$ANDROID_HOME" --licenses`
+1. Run `$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --sdk_root="$ANDROID_HOME" "platform-tools" "platforms;android-34" "build-tools;34.0.0" "ndk;27.3.13750724"`
+1. Run `rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android x86_64-linux-android`
+1. Run `bun run tauri android build --debug --apk` to create the apk for testing
+
 # Sync to db schema
 
 The source of truth for the database is `supabase/schemas/`. Edit those files, never
